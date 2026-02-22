@@ -1,0 +1,5 @@
+{
+  "name": "Mindspark Labelling",
+  "description": "Generate professional shipping labels from Excel invoices with automatic barcode generation and PDF merging.",
+  "requestFramePermissions": []
+}
